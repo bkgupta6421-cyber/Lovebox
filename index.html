@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LoveBox</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#ff4d6d;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+width:320px;
+box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+input{
+width:90%;
+padding:12px;
+margin-top:15px;
+font-size:18px;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#ff4d6d;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+h1{
+color:#ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>❤️ LoveBox</h1>
+
+<p>Enter Password</p>
+
+<input type="password" id="pass">
+
+<br>
+
+<button onclick="login()">Open</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+
+function login(){
+
+let p=document.getElementById("pass").value;
+
+if(p=="Banix029"){
+
+window.location="chat.html";
+
+}else{
+
+document.getElementById("msg").innerHTML="❌ Wrong Password";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
